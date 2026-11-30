@@ -294,6 +294,15 @@ html{
         width: 100%;
         box-sizing: border-box;
     }
+    .testimonials-section{
+        padding: 60px 5%;
+    }
+    .testimonials-heading h2{
+        font-size: 27px;
+    }
+    .testimonials-heading p{
+        font-size: 14px;
+    }
     .testimonials-container{
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 20px;
