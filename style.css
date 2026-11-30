@@ -305,16 +305,29 @@ html{
     }
     .testimonials-container{
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 20px;
+        gap: 18px;
     }
     .testimonials-card{
-        padding: 22px;
+        padding: 20px;
     }
     .testimonials-card img{
         width: 85px;
         height: 85px;
     }
 
+}
+@media (max-width:600px){
+    .testimonials-container{
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .testimonials-card{
+        padding: 25px 20px;
+    }
+    .testimonials-card p{
+        font-size: 14px;
+        line-height: 1.7;
+    }
 }
 @media(max-width: 450px) {
     .footer-container{
