@@ -345,6 +345,18 @@ html{
     .applicants-content p{
         font-size: 14px;
     }
+    .manage-section{
+        padding: 40px;
+    }
+    .applicant-form-container{
+        padding: 22px 15px;
+    }
+    .form-grid{
+        grid-template-columns: 1fr;
+    }
+    .manage-heading h1{
+        font-size: 29px;
+    }
 }
 @media(max-width: 450px) {
     .footer-container{
