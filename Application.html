@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container navbar">
+            <a href="#home" class="logo">
+                <img src="image/Jawabu.jfif" alt="logo">
+                <span>JAWABU</span>
+                <small>MANPOWER CONSULTANCY</small>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="About.html">About Us</a>
+                <a href="Services.html">Services</a>
+                <a href="Jobs.html">Available Jobs</a>
+                <a href="Application.html" class="active">My Application</a>
+                <a href="Contact.html">Contact</a>
+                
+            </nav>
+            <a href="Contact.html" class="nav-button">Get In Touch</a>
+            <button class="menu-toggle" id="menu-toggle">☰</button>
+        </div>
+    </header>
+        <section class="tracker-section">
+            <div class="tracker-heading">
+                <h1>Applicant Tracker</h1>
+                <p>View registered applicants and monitor their progress through the recruitment process.</p>
+            </div>
+            <div class="tracker-notice">
+                <span>i</span>
+                Applicant information is updated as clients progress through the recruitment process
+            </div>
+            <div class="tracker-actions">
+                <input type="text" id="searchApplicant" placeholder="Search by applicant name"...>
+                <select id="statusFilter">
+                    <option value="all">All statuses</option>
+                    <option value="Submitted">Submitted</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Not Scheduled">Not Scheduled</option>
+                    <option value="Scheduled">Scheduled</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Completed">Completed</option>
+                </select>
+                <button type="button" class="add-applicant-btn">+ Add Applicant</button>
+            </div>
+            <p class="applicant-count">Showing 2 applicants</p>
+            <div class="table-wrapper">
+                <table class="applicant-table">
+                    <thead>
+                        <tr>
+                            <th>No.</th>
+                            <th>NAME</th>
+                            <th>PASSPORT</th>
+                            <th>JOB</th>
+                            <th>COUNTRY</th>
+                            <th>DOCUMENTS AUTHENTICATION</th>
+                            <th>WORK PERMIT</th>
+                            <th>INTERVIEW</th>
+                            <th>VISA APPLICATION</th>
+                            <th>MEDICAL ASSESMENTS</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>John Kamau</td>
+                            <td>Passport</td>
+                            <td>Farm Worker</td>
+                            <td>Australia</td>
+                            <td><span class="status submitted">Submitted</span></td>
+                            <td><span class="status pending">Pending</span></td>
+                            <td><span class="status not-scheduled">Not Scheduled</span></td>
+                            <td><span class="status progress">In Progress</span></td>
+                            <td><span class="status pending">Pending</span></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Mary Akinyi</td>
+                            <td>Passport</td>
+                            <td>Caregiver</td>
+                            <td>Canada</td>
+                            <td><span class="status submitted">Submitted</span></td>
+                            <td><span class="status submitted">Submitted</span></td>
+                            <td><span class="status scheduled">Scheduled</span></td>
+                            <td><span class="status progress">In Progress</span></td>
+                            <td><span class="status pending">Pending</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-about">
+                <h2>JAWABU</h2>
+                <span>MANPOWER CONSULTANCY</span>
+                <P>
+                    Conecting talented individuals with international employment 
+                    opportunities through professional recruitment support and career quidance
+                </P>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="About.html">About Us</a>
+                <a href="Services.html">Services</a>
+                <a href="Jobs.html">Available Jobs</a>
+                <a href="Contact.html">Contact Us</a>
+            </div>
+            <div class="footer-links">
+                <h3>Our Services</h3>
+                <a href="#services">International Recruitment</a>
+                <a href="#services">Career Guidance</a>
+                <a href="Jobs.html">Job Application</a>
+                <a href="Jobs.html">Employment Opportunities</a>
+            
+            </div>
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" target="_blank" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Jawabu Manpower Consultancy. All Rights Reserved</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
