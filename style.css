@@ -407,13 +407,13 @@ html{
         overflow: hidden;
     }
     .jobs-container{
-        display: grid;
-        grid-template-columns: minmax(0, 1fr);
-        width: 100%;
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        width: 100% !important;
         gap: 25px;
     }
     .job-card{
-        width: 100%;
+        width: 100% !important;
         max-width: 100%;
         height: 220px;
         object-fit: cover;
