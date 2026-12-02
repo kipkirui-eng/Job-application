@@ -384,7 +384,27 @@ html{
         font-size: 29px;
     }
 }
-@media(max-width: 450px) {
+@media screen and (max-width: 600px){
+    .testimonials-container{
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        width: 100% !important;
+        gap: 20px;
+    }
+    .testimonials-card{
+        width: 100% !important;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+
+    }
+    .testimonials-card p{
+        word-break: normal;
+        overflow-wrap: break-word;
+    }
+}
+    
+@media (max-width: 450px) {
     .footer-container{
         grid-template-columns: 1fr;
     }
