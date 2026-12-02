@@ -415,7 +415,7 @@ html{
     .job-card{
         width: 100% !important;
         max-width: 100%;
-        height: outo;
+        height: auto;
         object-fit: cover;
     }
     .job-content{
