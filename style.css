@@ -1442,6 +1442,10 @@ html{
     background: #e3f3eb;
     color: #28765b;
 }
+.not-completed{
+    background: #cbd5e1;
+    color: #89594d;
+}
 .scheduled{
     background: #e3f3eb;
     color: #28765c;
@@ -1449,4 +1453,20 @@ html{
 .not-scheduled{
     background: #f8eee1;
     color: #a76c21;
+}
+.under-review{
+    background: #cbd5e1;
+    color: #a99172;
+}
+.verified{
+    background: #e3f3eb;
+    color: #28765c;
+}
+.issued{
+    background: #e3f3eb;
+    color: #28765c;
+}
+.passed{
+    background: #e3f3eb;
+    color: #28765c;
 }
