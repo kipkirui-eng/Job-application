@@ -408,14 +408,14 @@ html{
     }
     .jobs-container{
         display: grid !important;
-        grid-template-columns: minmax(0, 1fr) !important;
+        grid-template-columns: 1fr !important;
         width: 100% !important;
         gap: 25px;
     }
     .job-card{
         width: 100% !important;
         max-width: 100%;
-        height: 220px;
+        height: outo;
         object-fit: cover;
     }
     .job-content{
