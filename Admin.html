@@ -50,6 +50,58 @@
                 <p id="totalApplicants">0</p>
             </div>
         </div>
+        <div class="applicant-form-container" id="applicantFormContainer">
+            <h2>Add New Applicant</h2>
+            <p>
+                Fill in the applicant's information below.
+            </p>
+            <form id="applicantForm">
+                <div class="form-grid">
+                    <input type="text" id="applicantName" placeholder="Applicant Full Name" required>
+                    <input type="text" id="applicantJob" placeholder="Job Applied For" required>
+                    <input type="text" id="applicantCountry" placeholder="Country" required>
+
+                    <select id="passportStatus">
+                        <option>Submitted</option>
+                        <option>Pending</option>
+                        <option>Under Review</option>
+                        <option>Verified</option>
+                    </select>
+                    <select id="documentStatus">
+                        <option>Under Review</option>
+                        <option>Submitted</option>
+                        <option>Pending</option>
+                        <option>Verified</option>
+                    </select>
+                    <select id="permitStatus">
+                        <option>Pending</option>
+                        <option>Submitted</option>
+                        <option>In Progress</option>
+                        <option>Issued</option>
+                    </select>
+                    <select id="interviewStatus">
+                        <option>Not Scheduled</option>
+                        <option>Scheduled</option>
+                        <option>Completed</option>
+                    </select>
+                    <select id="visaStatus">
+                        <option>Pending</option>
+                        <option>In Progress</option>
+                        <option>Issued</option>
+                    </select>
+                    <select id="medicalStatus">
+                        <option>Not Completed</option>
+                        <option>Pending</option>
+                        <option>Scheduled</option>
+                        <option>Passed</option>
+                    </select>
+                </div>
+                <div class="form-button">
+                    <button type="submit">Save Applicant</button>
+                    <button type="button" id="cancelAddplicant">Cancel</button>
+                </div>
+            </form>
+        </div>
         <div class="admin-table-wrapper">
             <table class="applicant-table">
                 <thead>

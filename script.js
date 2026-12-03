@@ -72,3 +72,88 @@ Message: ${message}`;
         }
     });
 }
+const openForm=
+document.getElementById("openApplicantForm");
+const formContainerForm=
+document.getElementById("applicantFormContainer");
+const cancelForm=
+document.getElementById("cancelApplicant");
+const applicantForm=
+document.getElementById("applicantForm");
+const tableBody=
+document.getElementById("adminApplicantTable");
+const totalApplicants=
+document.getElementById("totalApplicants");
+
+let applicants=
+JSON.parse(localStorage.getItem("jawabuApplicants"))||[]
+
+openForm.addEventListener("click", function() {
+    formContainerForm.style.display = "block";
+});
+
+cancelForm.addEventListener("click", function() {
+    formContainer.style.display = "none";
+    applicantForm.reset();
+});
+
+function displayApplicants() {
+    tableBody.innerHTML = "";
+
+    applicants.forEach(function(applicant, index) {
+        const row = document.createElement("tr");
+
+        const values = [
+            index + 1,
+            applicant.name,
+            applicant.job,
+            applicant.country,
+            applicant.progress,
+            "Added"
+        ];
+
+        values.forEach(function(value) {
+            const cell = document.createElement("td");
+            cell.textContent = value;
+            row.appendChild(cell);
+        });
+
+        tableBody.appendChild(row);
+    });
+
+    totalApplicants.textContent = applicants.length;
+}
+
+applicantForm.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const newApplicant = {
+        name: document.getElementById("applicantName").value.trim(),
+        job: document.getElementById("applicantJob").value.trim(),
+        country: document.getElementById("applicantCountry").value.trim(),
+        passport: document.getElementById("passportStatus").value,
+        documents: document.getElementById("documentStatus").value,
+        permit: document.getElementById("permitStatus").value,
+        interview: document.getElementById("interviewStatus").value,
+        visa: document.getElementById("visaStatus").value,
+        medical: document.getElementById("medicalStatus").value,
+        progress: document.getElementById("visaStatus").value
+    };
+
+    applicants.push(newApplicant);
+
+    localStorage.setItem(
+        "jawabuApplicants",
+        JSON.stringify(applicants)
+    );
+
+    displayApplicants();
+
+    applicantForm.reset();
+    formContainer.style.display = "none";
+
+    alert("Applicant added successfully!");
+});
+
+
+displayApplicants();

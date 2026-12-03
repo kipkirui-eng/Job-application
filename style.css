@@ -1554,3 +1554,6 @@ html{
     background: white;
     border-radius: 7px;
 }
+#applicantFormContainer{
+    display: none;
+}
