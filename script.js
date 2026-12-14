@@ -27,9 +27,9 @@ if (contactForm) {
         const subject = document.getElementById("subject").value;
         const message = document.getElementById("message").value;
 
-        const whatsappNumber = "254758185711";
+        const whatsappNumber = "254721727070";
 
-        const whatsappMessage = `Hello Jawabu Manpower Consultancy,
+        const whatsappMessage = `Hello Manpower Uk Limited Support,
 
 Name: ${name}
 Email: ${email}
