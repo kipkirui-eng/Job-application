@@ -1483,4 +1483,12 @@ html{
     background: #e3f3eb;
     color: #28765c;
 }
+.done{
+    background: #e3f3eb;
+    color: #28765c;
+}
+.not-yet-applied{
+    background: #cbd5e1;
+    color: #89594d;
+}
 
